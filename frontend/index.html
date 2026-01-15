@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="dot"></div>
+          <div class="brand-text">
+            <div class="title">Chatbot</div>
+            <div class="subtitle">ALS desease</div>
+          </div>
+        </div>
+
+        <div class="top-actions">
+          <button id="btnClear" class="btn ghost" title="Clear chat">Clear</button>
+        </div>
+      </header>
+
+      <main class="main">
+        <section id="chat" class="chat" aria-label="Chat messages"></section>
+
+        <section class="composer">
+          <form id="chatForm" class="composer-inner">
+            <textarea
+              id="message"
+              class="input"
+              placeholder="Message..."
+              rows="1"
+              autocomplete="off"
+            ></textarea>
+
+            <div class="composer-actions">
+              <button type="button" id="btnSources" class="btn ghost" title="Toggle sources">
+                Sources
+              </button>
+              <button type="submit" id="btnSend" class="btn primary" title="Send">
+                Send
+              </button>
+            </div>
+          </form>
+
+          <div class="hint">
+            Press <kbd>Enter</kbd> to send • <kbd>Shift</kbd>+<kbd>Enter</kbd> for newline
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
